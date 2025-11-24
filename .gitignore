@@ -1,0 +1,39 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# JaCoCo
+/jacoco.exec
+/jacoco-report/
+/site/
+
+# Jqwik
+.jqwik-database/
+jqwik-database/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+*.log
+*.tmp
+*.swp
+
+# Arquivos de build
+*.class
